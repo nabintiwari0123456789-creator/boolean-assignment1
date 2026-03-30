@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hello</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <h1 class="text-center">Hello</h1>
+
+    <div class="container">
+        <div class="row justify-content-center mt-3">
+
+            <div class="col-3">
+                <div class="input-group">
+                    <input
+                        type="text"
+                        id="number_1"
+                        class="form-control"
+                        placeholder="first number"/>
+                </div>
+            </div>
+
+            <div class="col-3">
+                <div class="input-group">
+                    <input
+                        type="text"
+                        id="number_2"
+                        class="form-control"
+                        placeholder="second number"/>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="row justify-content-center mt-3">
+            <button type="button" class="btn btn-primary col-2" id="button_sum">
+                Total
+            </button>
+        </div>
+
+        <div class="row text-center mt-4">
+            <span id="result">Result</span>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        let number_1, number_2, result;
+
+        document.getElementById("button_sum").onclick = function () {
+
+            number_1 = document.getElementById("number_1").value;
+            console.log(`number_1 = ${number_1} type = ${typeof number_1}`);
+
+            number_2 = document.getElementById("number_2").value;
+            console.log(`number_2 = ${number_2} type = ${typeof number_2}`);
+
+            result = (number_1 === number_2);
+            console.log(`Result = ${result} type = ${typeof result}`);
+
+            document.getElementById("result").textContent = result;
+        }
+    </script>
+
+vb </body>
+</html>
